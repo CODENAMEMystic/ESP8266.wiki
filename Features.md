@@ -1,8 +1,13 @@
 # v1.1.0
 
 ## Features
+* Functional network
+* Webserver
+* Deauth Attack
+* Beacon Flood
 
 ### Patches
+* User interface theme color change
 
 ### Hardware
 * NodeMCU ESP8266 Development Board
