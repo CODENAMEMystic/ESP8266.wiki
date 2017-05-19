@@ -45,9 +45,8 @@ It is not a frequency jammer as claimed falsely by many people. Its attack, how 
 
 Any redistributing, advertising or selling of this project as "jammer" without clearly stating it as a pentesting device for testing purposes only, is prohibited!
 
-My intention with this project is to draw more attention to this issue.
+My intention with this project is for proof of concept ideas.
 This attack shows how vulnerable the 802.11 Wi-Fi standard is and that it has to be fixed.
-A solution is already there, why don’t we use it?
 
 ## Installation [I will add in how to install this after v1.2.0 release]
 
